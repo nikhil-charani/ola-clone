@@ -1,0 +1,611 @@
+body{
+    /* overflow: hidden; */
+    overflow: auto;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+#h1{
+
+    border: 2px solid;
+    background-image: url('./img/hero-banner.webp');
+    background-size: cover;
+    transform: skewY(-1.8deg) translateY(-50px);
+    height: 380px;
+    z-index: 1;
+}
+#n1{
+    background-color: black;
+    /* transform: rotate(2.5deg); */
+    /* transform: skewY(2deg) translateY(30px); */
+    margin-top: 0px;
+    height: 60px;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    display: flex;
+    z-index: 3;
+}
+/* .sc10{
+    border: 2px solid white;
+} */
+
+#sc12{
+    width: 350px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    margin: auto;
+    margin-left: 2px;
+}
+#sc12 ul{
+    color: white;
+    /* background-color: red; */
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    font-family: 'gentonamedium';
+    font-weight: 600;
+    font-size: 14.5px;
+}
+#sc11{
+    display: flex;
+    margin-left: 5.1%;
+}
+
+#sc13{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 140px;
+
+}
+
+.bu10{
+    height: 45px;
+    font-weight: 600;
+    margin-left: 20px;
+
+}
+#bu11{
+    background-color: rgb(74, 71, 71);
+    color: white;
+}
+
+/* #n2{
+    background-image: url('images/hero-banner.webp');
+    background-size: cover;
+    transform: rotate(-2.5deg) scale(1.25,1.25);
+    height: 330px;
+    z-index: 1;
+} */
+
+#p10{
+    /* border: 2px solid; */
+    color: white;
+    position: absolute;
+    top: 60px;
+    z-index: 3;
+    padding-left: 250px;
+}
+#h10{
+    font-size: 45px;
+    font-weight: 1000;
+    font-family: 'gentonamedium';
+}
+
+/* --------------------------------------------------------------------------------------------------  */
+
+#p11{
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: center;
+    margin-top: 28px;
+    
+}
+#im10{
+    width: 1020px;
+}
+
+/* -----------------------------------------------------------------------------------  */
+
+#p12{
+    /* border: 2px solid red; */
+    padding-bottom: 280px;
+}
+#sc14{
+    /* border: 2px solid greenyellow; */
+    text-align: center;
+    font-family: 'gentonamedium';
+    font-size: 30px;
+    padding-top: 60px;
+    padding-bottom: 18px;
+}
+#sc15{
+    display: flex;
+    /* border: 2px solid; */
+    padding-left: 250px;
+    padding-right: 250px;
+}
+.fi10{
+    /* border: 2px solid; */
+    margin: auto;
+    
+}
+.im11{
+    width: 140px;
+    margin: auto;
+}
+
+.im12{
+    display: flex;
+}
+.fc10{
+    font-size: 40px;
+    text-align: center;
+    font-weight: 700;
+}
+.h11{
+    text-align: center;
+    font-weight: 800;
+    font-size: 30px;
+}
+.pa10{
+    text-align: center;
+}
+
+/* ---------------------------------------------------------------------------------  */
+
+#p13{
+    /* border: 2px solid blue; */
+    padding-bottom: 9%;
+}
+#sc17{
+    display: flex;
+    /* border: 2px solid; */
+    padding-left: 9%;
+    padding-right: 9%;
+    justify-content: center;
+}
+.im14{
+    width: 100%;
+    /* border: 2px solid; */
+}
+.fi14{
+    /* border: 2px solid; */
+    width: 25%;
+    margin: 15px;
+}
+
+/* #sc16{
+    border: 2px solid;
+
+} */
+#h12{
+    font-size: 42px;
+    margin-left: 16.8%;
+    font-weight: bold;
+    font-family: 'gentonamedium';
+
+}
+.fc11{
+    font-size: 27px;
+    font-weight: 1000;
+}
+.pa11{
+    font-size: 19px;
+    font-weight: 500;
+    color: rgb(110, 108, 108);
+    font-family: 'gentonabook';
+}
+
+
+/* ---------------------------------------------------------------------------------  */
+
+#p14{
+    display: flex;
+    /* border: 2px solid; */
+    font-family: 'gentonabook';
+    font-family: 'Magezon-Icons' !important;
+    padding-bottom: 200px;
+
+}
+
+#se16{
+    width: 50%;
+}
+#se17{
+    width: 40%;
+    margin: 5.2%;
+    margin-left: 3%;
+}
+#vi1{
+    /* width: 50%; */
+    height: 630px;
+    margin-left: 31.2%;
+}
+/* .se15{
+    border: 2px solid greenyellow;
+} */
+
+#h14{
+    font-size: 48px;
+    font-family: 'Magezon-Icons' !important;
+}
+.pa12{
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.pa14{
+    font-size: 20px;
+}
+
+
+/* --------------------------------------------------------------------------------------------  */
+
+#p15{
+    height: 1100px;
+    background-color: rgb(192, 230, 116);
+    transform: skewY(-1.8deg);
+
+}
+
+#p50{
+    transform: skewY(1.8deg);
+    padding-top: 6.6%;
+}
+
+#se19{
+    display: flex;
+    /* border: 2px solid; */
+    justify-content: center;
+}
+/* .as15{
+    /* border: 2px solid greenyellow; /
+    /* margin-left: 50px; /
+} */
+
+#im16{
+    /* border: 2px solid gold; */
+    display: flex;
+    margin-top: -26px;
+}
+
+#im15{
+    width: 550px;
+}
+#h15{
+    font-size: 48px;
+    font-weight: bold;
+    font-family: 'gentonamedium';
+    margin-left: 14%;
+}
+#pa15{
+    font-size: 25px;
+}
+#bu14{
+    background-color: rgb(151, 204, 71);
+    color: green;border: none;
+    font-size: 15px;
+    padding: 5px;
+}
+#h16{
+    font-size: 27px;
+    font-weight: 700;
+}
+#as17{
+    padding-top: 0px;
+}
+/* .fi15{
+    border: 2px solid red;
+} */
+#pa15, #h16{
+    padding-left: 42px;
+}
+
+#p51{
+    transform: skewY(1.8deg);
+    display: flex;
+    /* border: 2px solid red; */
+    justify-content: center;
+    padding-top: 4.5%;
+}
+.se20{
+    /* border: 2px solid rgb(95, 47, 255); */
+    margin: 30px;
+}
+#pa17{
+    font-size: 25px;
+    font-weight: 0px;
+}
+
+#pa18{
+    font-size: 26px;
+    font-weight: 550;
+}
+
+#pa19{
+    font-size: 19px;
+    color: rgb(28, 158, 28);
+    font-weight: 600;
+}
+
+#se22{
+    width: 700px;
+}
+
+.im18{
+    /* margin-top: 10px; */
+    padding-top: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 186px;
+}
+
+/* ---------------------------------------------------------------------------  */
+
+#p16{
+    padding-top: 8%;
+}
+
+#se26{
+    display: flex;
+    justify-content: center;
+}
+.im24{
+    display: block;
+    margin: 23px;
+    /* border: 2px solid red; */
+}
+#im25{
+    /* height: 45%; */
+    padding-top: 5%;
+    width: 106.4%;
+}
+#se25{
+    display: flex;
+    /* border: 2px solid greenyellow; */
+}
+
+.as18{
+    /* border: 2px solid rebeccapurple; */
+    margin-right: 6%;
+    font-size: 15.9px;
+    line-height: 22px;
+}
+#pa20{
+    font-size: 18px;
+}
+.se23{
+    margin-left: 18%;
+}
+.im24{
+    width: 500px;
+}
+/* #as19{
+    width: 40%;
+} */
+ .h18{
+    margin-bottom: -10px;
+ }
+ #h17{
+    font-size: 45px;
+    font-weight: bold;
+    font-family: 'gentonamedium';
+ }
+
+ #pa22{
+    margin-left: 18%;
+    font-size: 22px;
+    font-weight: 550;
+    color: rgb(70, 162, 70);
+    margin-top: -8px;
+ }
+
+ #h19{
+    margin-left: 18%;
+    font-size: 45px;
+    margin-top: 19%;
+ }
+
+
+
+
+ #p511{
+    margin-left: 7%;
+    margin-top: -30px;
+    transform: skewY(0deg);
+    display: flex;
+    /* border: 2px solid red; */
+    justify-content: center;
+    /* padding-top: 4.5%; */
+    margin-bottom: 18%;
+}
+.se201{
+    /* border: 2px solid rgb(95, 47, 255); */
+    margin: 30px;
+}
+#pa17{
+    font-size: 25px;
+    font-weight: 0px;
+}
+
+#pa18{
+    font-size: 26px;
+    font-weight: 550;
+}
+
+#pa19{
+    font-size: 19px;
+    color: rgb(28, 158, 28);
+    font-weight: 600;
+}
+
+#se22{
+    width: 700px;
+}
+
+.im188{
+    /* margin-top: 10px; */
+    padding-top: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 270px;
+}
+
+
+
+/* --------------------------------------------------------------------------------------  */
+
+#p17{
+    transform: skewY(-1.8deg);
+    /* height: 400px; */
+    background-color: gainsboro;
+}
+
+#p171{
+    transform: skewY(1.8deg);
+
+}
+.im26{
+    width: 325px;
+}
+#se29{
+    display: flex;
+    justify-content: center;
+}
+#p171{
+    padding-top: 9%;
+    padding-bottom: 9%;
+}
+/* .se27{
+    border: 2px solid;
+} */
+.fi16{
+    /* border: 2px solid red; */
+    margin: 0.85%;
+}
+.fc12{
+    font-size: 21.5px;
+    font-weight: 600;
+    padding-top: 6px;
+}
+.pa23{
+    color: rgb(45, 140, 45);
+    font-weight: 600;
+    font-size: 18px;
+}
+#h20{
+    font-size: 45px;
+    margin-left: 15.6%;
+    padding-bottom: 18px;
+}
+
+
+/* ----------------------------------------------------------------------------  */
+
+#p18{
+    margin-top: 10%;
+    margin-bottom: 15%;
+}
+
+#se32{
+    display: flex;
+    /* border: 2px solid; */
+
+    margin-left: 12%;
+
+}
+
+.fi20{
+    /* border: 2px solid red; */
+    background-color: rgb(237, 244, 214);
+}
+
+.im27{
+    margin: 30px;
+    border-radius: 10px;
+}
+
+.fc14{
+    margin-left: 30px;
+    margin-top: 22px;
+    font-size: 25px;
+    font-weight: 600;
+}
+.pa24{
+    margin-left: 30px;
+    color: rgb(83, 81, 81);
+    font-weight: 545;
+}
+
+#h21{
+    font-size: 45px;
+    margin-left: 14.5%;
+    font-weight: bold;
+}
+
+/* --------------------------------------------------------------------------------  */
+
+#fo1{
+    display: flex;
+    margin-left: 16%;
+    transform: skewY(1.8deg);
+    padding-top: 6%;
+
+}
+.ul1{
+    list-style: none;
+    font-weight: 600;
+    font-size: 16px;
+
+}
+.fo2{
+    margin-right: 3%;
+    line-height: 32px;
+}
+
+.im29{
+    margin-right: 20px;
+    font-weight: 540;
+}
+
+#im28{
+    margin-top: 10%;
+    /* padding-left: 5%; */
+}
+
+#fo2{
+    display: flex;
+    margin-left: 16%;
+    transform: skewY(1.8deg);
+    padding-bottom: 5%;
+
+}
+
+#pa25{
+    font-size: 14px;
+}
+#fd7{
+    width: 30%;
+    text-decoration: underline;
+    margin-left: 10.5%;
+}
+#ul5{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.fd5{
+    color: gray;
+}
+
+#fd9{
+    margin-left: 5%;
+}
+
+#p19{
+    background-color: rgb(189, 183, 183);
+    transform:skewY(-1.8deg);
+}
